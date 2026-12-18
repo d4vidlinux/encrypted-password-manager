@@ -59,28 +59,25 @@ The script use Fernet cryptograpy. Click on 'Encrypt data' button for use it. 'D
 
 ## 🚀 Usage
 
-1. Install Python
 
-    [Download Python](https://www.python.org/downloads)
-
-2. Clone the repository
+1. Clone the repository
     ```bash
     git clone https://github.com/d4vidlinux/encrypted-password-manager.git
     cd encrypted-password-manager
     ```
 
-3. Venv (Virtual environment)
+2. Venv (Virtual environment)
     ```bash
     python3 -m venv venv
     source venv/bin/activate
     ```
 
-4. Install requirements
+3. Install requirements
     ```bash
     pip install -r requirements.txt
     ```
 
-5. Execute
+4. Execute
     ```bash
     python3 main.py
     ```
@@ -89,8 +86,6 @@ The script use Fernet cryptograpy. Click on 'Encrypt data' button for use it. 'D
 
 In Linux, the tkinter is not installed. Install with your package installer `python3-tk`.
 Test using `python3 -m tkinter`.
-
-The `main.py` is the init programm. Don't exclude or move the function files: `guifunctions.py` or `sqlfunctions.py`.
 
 This project is intended for educational and personal use only.
 Although it uses encryption, it has not been professionally audited and should not be considered production-ready.
