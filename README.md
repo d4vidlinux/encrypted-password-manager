@@ -1,11 +1,27 @@
 # Simple Account Management
 
 This is a simple local CRUD script in GUI and CLI version written in Python. 
+
+
+Uses login page to get into password manager.
+
+The fields are:
+
+- Username
+- Password
+
+You can Register, Login and Delete the typed account.
+
+![Login Interface](Pictures/login.png)
+
+![Login Interface with credentials](Pictures/login_with_credentials.png)
+
 The script generate a key called "decrypt.key". Store this key in the script folder for decrypt your passwords, if you lost it, the password will be not decrypted. All account will store in the database.
 
 
-To use the auto password generator, leave the password field blank. It create a password with 11 characters.
-The filds are:
+To use the auto password generator, leave the password field blank. It create a password with 10 characters.
+
+The fields are:
 
 - Platform 
 - Username 
@@ -16,17 +32,18 @@ Only the Password field can stay blank.
 Created in tkinter GUI, this is a test for front-end experience. Splited in 2 frames. Client side and tree view, no limit to store passwords.
 
 
-![interface GUI](app.png)
+![interface GUI](Pictures/app.png)
 
 
 The script use Fernet cryptograpy. Click on 'Encrypt data' button for use it. 'Decrypt data' for decrypt source.
 
 
-![encrypt GUI](encrypted.png)
+![encrypt GUI](Pictures/encrypted.png)
 
 
 ## 🔑 Features
 
+- Login Interface
 - Database
 - Symmetric key
 - Graphical User Interface (GUI)
