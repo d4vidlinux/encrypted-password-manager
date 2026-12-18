@@ -1,6 +1,6 @@
 from sqlfunctions import *
-from guifunctions import *
-
+from loginWindow import Login
 
 if __name__ == "__main__":
-    Application()
+    Login()
+        
